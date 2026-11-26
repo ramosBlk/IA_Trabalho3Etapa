@@ -1,0 +1,15 @@
+Aqui está um exemplo de algoritmo de ordenação Bubble Sort em C, bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para imprimir o array
+void imprimirArray(int arr[], int tamanho) {
+    int i;
+    for (i = 0; i < tamanho; i++)
+        printf("%d ", arr[i]);
+    printf("\n");
+}
+
+// Função para realizar a ordenação Bubble Sort
+void bubbleSort(int arr[], int tamanho) {

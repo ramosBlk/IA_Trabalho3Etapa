@@ -1,0 +1,44 @@
+Aqui está um algoritmo de ordenação Bubble Sort em C bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para imprimir um array
+void imprimirArray(int arr[], int tamanho) {
+    int i;
+    for (i = 0; i < tamanho; i++)
+        printf("%d ", arr[i]);
+    printf("\n");
+}
+
+// Função para implementar o Bubble Sort
+void bubbleSort(int arr[], int tamanho) {
+    int i, j, temp;
+
+    // Exibe o array original
+    printf("Array original: \n");
+    imprimirArray(arr, tamanho);
+
+    // Bubble Sort
+    for (i = 0; i < tamanho-1; i++) {
+        // Últimos i elementos já estão ordenados
+        for (j = 0; j < tamanho-i-1; j++) {
+            // Troca se o elemento encontrado é maior que o próximo
+            if (arr[j] > arr[j+1]) {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+
+        // Exibe o array após cada passo
+        printf("Passo %d: \n", i+1);
+        imprimirArray(arr, tamanho);
+    }
+
+    // Exibe o array ordenado
+    printf("Array ordenado: \n");
+    imprimirArray(arr, tamanho);
+}
+
+//
